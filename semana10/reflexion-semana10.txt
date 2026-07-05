@@ -1,0 +1,9 @@
+Las metodologías ágiles y las herramientas tecnológicas transforman la participación ciudadana al descentralizar la gestión de proyectos comunitarios. 
+El uso de un backlog permite estructurar las demandas sociales de forma clara, visible y priorizada por nivel de urgencia real. 
+Por su parte, la automatización con plataformas como n8n elimina la carga operativa y el trabajo administrativo manual del equipo veedor. 
+Esto asegura que cada reporte ciudadano sea procesado, clasificado y canalizado de manera inmediata y sin errores humanos. 
+Finalmente, canales accesibles como Telegram democratizan la comunicación al conectar directamente a los vecinos con el estado de sus solicitudes. 
+Al integrar chats, bots y alertas masivas en tiempo real, se fomenta una cultura de transparencia, rendición de cuentas y confianza. 
+Esta combinación técnica evita que las iniciativas comunitarias mueran en la burocracia o el olvido por falta de seguimiento constante. 
+Así, la tecnología se convierte en un puente eficiente que potencia el control social, la colaboración activa y el impacto colectivo. 
+En conclusión, el enfoque ágil y automatizado convierte la veeduría en un proceso dinámico, organizado, sostenible y de alto valor social.

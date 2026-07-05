@@ -1,0 +1,16 @@
+¿Qué 2 tareas del backlog haría primero?
+
+1. Registrar un reporte de un problema en la comunidad.
+2. Consultar los reportes registrados para hacer seguimiento.
+
+¿Por qué son las más importantes?
+
+Porque la función principal de la plataforma es permitir que los ciudadanos reporten incidencias y que el equipo pueda consultarlas para darles seguimiento. Sin estas dos funciones, la plataforma no cumpliría su objetivo principal.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+
+Una tarea está terminada cuando:
+
+- Funciona correctamente sin errores.
+- Fue probada y se verificó que cumple su objetivo.
+- Quedó registrada en Git con su respectivo commit.
